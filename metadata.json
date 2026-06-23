@@ -1,0 +1,6 @@
+{
+  "name": "Japan Rail Pass Calculator",
+  "description": "Interactive mobile-first Japan Rail Pass savings calculator, route planner, and optimization guide for international travelers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
